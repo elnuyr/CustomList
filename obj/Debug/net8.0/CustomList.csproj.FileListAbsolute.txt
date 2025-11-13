@@ -1,0 +1,14 @@
+C:\Users\nesir\source\repos\CustomList\bin\Debug\net8.0\CustomList.exe
+C:\Users\nesir\source\repos\CustomList\bin\Debug\net8.0\CustomList.deps.json
+C:\Users\nesir\source\repos\CustomList\bin\Debug\net8.0\CustomList.runtimeconfig.json
+C:\Users\nesir\source\repos\CustomList\bin\Debug\net8.0\CustomList.dll
+C:\Users\nesir\source\repos\CustomList\bin\Debug\net8.0\CustomList.pdb
+C:\Users\nesir\source\repos\CustomList\obj\Debug\net8.0\CustomList.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nesir\source\repos\CustomList\obj\Debug\net8.0\CustomList.AssemblyInfoInputs.cache
+C:\Users\nesir\source\repos\CustomList\obj\Debug\net8.0\CustomList.AssemblyInfo.cs
+C:\Users\nesir\source\repos\CustomList\obj\Debug\net8.0\CustomList.csproj.CoreCompileInputs.cache
+C:\Users\nesir\source\repos\CustomList\obj\Debug\net8.0\CustomList.dll
+C:\Users\nesir\source\repos\CustomList\obj\Debug\net8.0\refint\CustomList.dll
+C:\Users\nesir\source\repos\CustomList\obj\Debug\net8.0\CustomList.pdb
+C:\Users\nesir\source\repos\CustomList\obj\Debug\net8.0\CustomList.genruntimeconfig.cache
+C:\Users\nesir\source\repos\CustomList\obj\Debug\net8.0\ref\CustomList.dll

@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nesir\\source\\repos\\CustomList\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FBECA8EE-E794-4F31-94C7-62A4F326E52A}|CustomList.csproj|c:\\users\\nesir\\source\\repos\\customlist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBECA8EE-E794-4F31-94C7-62A4F326E52A}|CustomList.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBECA8EE-E794-4F31-94C7-62A4F326E52A}|CustomList.csproj|c:\\users\\nesir\\source\\repos\\customlist\\customlistmethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBECA8EE-E794-4F31-94C7-62A4F326E52A}|CustomList.csproj|solutionrelative:customlistmethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomListMethods.cs",
+              "DocumentMoniker": "C:\\Users\\nesir\\source\\repos\\CustomList\\CustomListMethods.cs",
+              "RelativeDocumentMoniker": "CustomListMethods.cs",
+              "ToolTip": "C:\\Users\\nesir\\source\\repos\\CustomList\\CustomListMethods.cs",
+              "RelativeToolTip": "CustomListMethods.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T21:09:16.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nesir\\source\\repos\\CustomList\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\nesir\\source\\repos\\CustomList\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T21:08:12.63Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
